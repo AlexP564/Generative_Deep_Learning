@@ -1,0 +1,84 @@
+#Baseline Model (0.83M Parameters, ~4min):
+block_size = 128
+batch_size = 128
+learning_rate = 1e-3
+config = GPTConfig(
+    block_size=block_size,
+    vocab_size=vocab_size,
+    n_block=4,
+    n_head=4,
+    n_embd=128,
+    dropout=0.0,
+    bias=False
+)
+
+#M1 Model (6.37M Parameters, ~22min):
+block_size = 128
+batch_size = 128
+learning_rate = 1e-3
+config = GPTConfig(
+    block_size=block_size,
+    vocab_size=vocab_size,
+    n_block=8,
+    n_head=8,
+    n_embd=256,
+    dropout=0.1,
+    bias=False
+)
+
+#M2 Model (3.22M Parameters, ~11min):
+block_size = 128
+batch_size = 128
+learning_rate = 1e-3
+config = GPTConfig(
+    block_size=block_size,
+    vocab_size=vocab_size,
+    n_block=4,
+    n_head=8,
+    n_embd=256,
+    dropout=0.1,
+    bias=True
+)
+
+#M3 Model (12.76M Parameters, ~33min):
+block_size = 128
+batch_size = 128
+learning_rate = 1e-3
+config = GPTConfig(
+    block_size=block_size,
+    vocab_size=vocab_size,
+    n_block=4,
+    n_head=16,
+    n_embd=512,
+    dropout=0.1,
+    bias=True
+)
+
+#M4 Model (3.24M Parameters, ~26min):
+block_size = 128
+batch_size = 256
+learning_rate = 1e-2
+config = GPTConfig(
+    block_size=block_size,
+    vocab_size=vocab_size,
+    n_block=4,
+    n_head=16,
+    n_embd=256,
+    dropout=0.1,
+    bias=True
+)
+
+#M5 Model (M Parameters, ~min):
+block_size = 128
+batch_size = 256
+learning_rate = 1e-4
+max_iters = 10_000
+config = GPTConfig(
+    block_size=block_size,
+    vocab_size=vocab_size,
+    n_block=4,
+    n_head=16,
+    n_embd=128,
+    dropout=0.1,
+    bias=False
+) 
